@@ -16,7 +16,7 @@
 <body>
 
 <h1>Privacy Policy — PickIT</h1>
-<p class="muted">Last updated: December 17, 2026</p>
+<p class="muted">Last updated: December 28, 2026</p>
 
 <p>
   This privacy policy explains how <strong>PickIT</strong> ("the app", "we", "our") handles
@@ -49,12 +49,89 @@
   details.
 </p>
 
+<h2>Camera (QR scanning)</h2>
+<p>
+  On phones, the app can use the camera to scan a QR code when a parent links a new
+  device to a PickIT Pro family. The camera is used <strong>only to read that QR
+  code</strong> — no photos are taken, stored, or sent. Camera access is requested only
+  at that moment, never at install time, and can be declined without affecting the rest
+  of the app.
+</p>
+
+<h2>YouTube API data we access and store</h2>
+<p>
+  To build each child's video feed, PickIT calls the <strong>YouTube Data API</strong> to
+  look up public information about the channels a parent selects. The app accesses,
+  collects, and stores only the following public YouTube information:
+</p>
+<ul>
+  <li>
+    <strong>Channel information</strong> — the channel name, handle/URL, description, and
+    profile thumbnail.
+  </li>
+  <li>
+    <strong>Video information</strong> for videos published by the selected channels — the
+    video ID, title, thumbnail, duration, view count, and publication date.
+  </li>
+</ul>
+<p>
+  This YouTube API data is used solely to display the channel and video feed and to keep it
+  current. It is stored <strong>only in a local cache on the user's device</strong> and is
+  never sent to us or to any server we control, so it is never stored on our servers. Video
+  entries are refreshed from YouTube every 12 hours on PickIT Pro (every 5 days on the free
+  tier), and any cached entry older than 25 days is deleted and re-fetched. Channel
+  information is refreshed every 25 days; if a channel's data can no longer be refreshed,
+  the cached channel details are cleared once they reach 30 days old. In every case, cached
+  YouTube API data is never retained for more than 30 days, and it is removed entirely when
+  the app is uninstalled or its app data is cleared.
+</p>
+
+<h2>How we use, process, and share information</h2>
+<p><strong>How we use and process information</strong></p>
+<ul>
+  <li>
+    <strong>On the device (PickIT itself)</strong> — profiles, the parent PIN, screen-time
+    settings, and viewing data are processed entirely on the user's device. The parent PIN
+    is stored only as a one-way cryptographic hash, so it can never be read back. The
+    "keep watching" list is kept for 7 days and the viewing history for 30 days, on the
+    device only.
+  </li>
+  <li>
+    <strong>Our family server</strong> (hosted on Google Cloud) — stores only the family
+    code and the random device IDs, for PickIT Pro family linking, as described above.
+  </li>
+</ul>
+<p><strong>Who we share information with</strong></p>
+<ul>
+  <li>
+    <strong>YouTube and Google (external parties)</strong> — the app calls the YouTube
+    Data API to fetch the public channel and video information described above, and plays
+    videos through YouTube's official embedded player. The video playback itself is
+    processed by YouTube's servers, as with any YouTube video. Your use of those services
+    is governed by the
+    <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>,
+    the
+    <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" rel="noopener">
+    YouTube API Services Terms of Service</a>, and the
+    <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.
+  </li>
+  <li>
+    <strong>Google Play (external party)</strong> — processes and verifies the PickIT Pro
+    subscription billing.
+  </li>
+  <li>
+    <strong>No other parties</strong> — we do not share information with any other third
+    party. The app contains no advertising, analytics, or tracking, and no information is
+    ever sold.
+  </li>
+</ul>
+
 <h2>Third-party services</h2>
 <p>The app uses the following third-party services:</p>
 <ul>
   <li>
     <strong>YouTube Data API</strong> — used to look up channels and their public video
-    information (titles, thumbnails, video IDs). This use is governed by the
+    information, as described in the section above. This use is governed by the
     <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" rel="noopener">
     YouTube API Services Terms of Service</a> and the
     <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.
@@ -70,6 +147,17 @@
     verify PickIT Pro family links, as described above.
   </li>
 </ul>
+
+<h2>Terms of Service</h2>
+<p>
+  By using PickIT, you agree to be bound by the
+  <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>
+  (https://www.youtube.com/t/terms) and the
+  <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service" rel="noopener">
+  YouTube API Services Terms of Service</a>, which govern all YouTube content played in the
+  app. Our full
+  <a href="terms.html">Terms of Use for PickIT</a> are available here.
+</p>
 
 <h2>Children's privacy</h2>
 <p>
