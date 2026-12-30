@@ -16,7 +16,7 @@
 <body>
 
 <h1>Privacy Policy — PickIT</h1>
-<p class="muted">Last updated: December 28, 2026</p>
+<p class="muted">Last updated: December 30, 2026</p>
 
 <p>
   This privacy policy explains how <strong>PickIT</strong> ("the app", "we", "our") handles
@@ -36,11 +36,42 @@
   control. Screen time is counted and stored on the device only.
 </p>
 <p>
-  If a parent links this device to a <strong>PickIT Pro family</strong>, the app generates a
-  <strong>random device ID</strong> (a randomly generated code — it is not your Android
-  device identifier) and sends it, together with the family code, to our family server.
-  The family server stores only the family code and the linked device IDs. It does not
-  store any personal information, and the device ID cannot be used to identify you.
+  <strong>PickIT Pro.</strong> When a parent opens the PickIT Pro page, buys Pro, or links this
+  device to a <strong>PickIT Pro family</strong>, the app sends the following to our family
+  server. It is used only to turn Pro on for up to 5 devices of the family:
+</p>
+<ul>
+  <li>
+    a <strong>random device ID</strong>, a code that the app makes up when it is installed;
+  </li>
+  <li>
+    a <strong>scrambled code for the phone or TV</strong>, made from the ID that Android gives
+    this app on this device, so that installing the app again does not use up another of the 5
+    places. The original Android ID never leaves the device, and we cannot read it from the
+    code;
+  </li>
+  <li>
+    the <strong>make and model of the device</strong> (for example "Samsung SM-S911B"), so the
+    parent can recognise it in the family's device list;
+  </li>
+  <li>
+    after a purchase, the <strong>purchase code from Google Play</strong>, which we use to ask
+    Google whether the subscription is active.
+  </li>
+</ul>
+<p>
+  The family server stores this for families with Pro, together with the family code, the state
+  of the subscription, and a record of changes to the family (such as a device that was added or
+  a subscription that ended), which is deleted after 180 days. None of it contains a name, an
+  email address, or anything a child watched.
+</p>
+<p>
+  <strong>Payment reports.</strong> If something goes wrong with a payment, a parent can choose
+  "Report a payment problem" on the PickIT Pro page. The app first shows everything that would
+  be sent: the payment steps with their times, the answers of Google Play and of our server, the
+  app version, the device model, the random device ID, and the family code. Nothing is sent
+  unless the parent taps Send. A report never contains children's names, channels, videos, the
+  PIN, or payment details, and it is deleted after 90 days.
 </p>
 <p>
   <strong>In-app purchases</strong> (the PickIT Pro subscription) are processed by
@@ -97,8 +128,9 @@
     device only.
   </li>
   <li>
-    <strong>Our family server</strong> (hosted on Google Cloud) — stores only the family
-    code and the random device IDs, for PickIT Pro family linking, as described above.
+    <strong>Our family server</strong> (hosted on Google Cloud) — stores the family code, the
+    devices of the family, the state of the subscription, and payment reports that a parent
+    sent, as described above.
   </li>
 </ul>
 <p><strong>Who we share information with</strong></p>
@@ -143,8 +175,8 @@
     <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.
   </li>
   <li>
-    <strong>Our family server</strong> (hosted on Google Cloud) — used only to create and
-    verify PickIT Pro family links, as described above.
+    <strong>Our family server</strong> (hosted on Google Cloud) — used only to turn on
+    PickIT Pro for a family's devices and to receive payment reports, as described above.
   </li>
 </ul>
 
@@ -163,8 +195,8 @@
 <p>
   PickIT is designed for children, including children under 13, and operates in line with
   COPPA. It does not collect personal information from children or anyone else. The
-  random device ID used for family linking is a random value, not a personal identifier,
-  and cannot be used to contact or identify a child. The app's purpose is to let a parent
+  device codes used for PickIT Pro are used only to turn Pro on for a family's devices, never
+  for advertising or tracking, and cannot be used to contact a child. The app's purpose is to let a parent
   restrict a child's viewing to chosen channels and set screen-time limits.
 </p>
 
@@ -176,7 +208,8 @@
 
 <h2>Contact</h2>
 <p>
-  If you have questions about this privacy policy, contact us at:
+  If you have questions about this privacy policy, or want us to delete what our family server
+  stores about your family, contact us at:
   <a href="mailto:dev.aboeidahmad@gmail.com">dev.aboeidahmad@gmail.com</a>.
 </p>
 
