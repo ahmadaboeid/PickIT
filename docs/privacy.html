@@ -89,6 +89,25 @@
   of the app.
 </p>
 
+<h2>Voice search (microphone)</h2>
+<p>
+  With PickIT Pro, a child can search by voice. This works only after someone taps the
+  microphone button and allows the microphone; Android asks the first time, and it can be
+  declined or turned off later without affecting the rest of the app. PickIT then uses the speech
+  service of the phone or TV, which is usually Google's. That service may send the voice to Google
+  to turn it into words, under the
+  <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.
+  PickIT gets only the words. It does not record, keep, or send the voice to us, and it looks for
+  the words on the device, among the videos of the channels the parent chose.
+</p>
+
+<h2>Searching for channels</h2>
+<p>
+  When a parent searches for a channel to add, the words they type are sent to YouTube to find
+  it, or to our server, which asks YouTube for the app. They are sent without the device ID, the
+  family code, or anything about a child.
+</p>
+
 <h2>YouTube API data we access and store</h2>
 <p>
   To build each child's video feed, PickIT calls the <strong>YouTube Data API</strong> to
@@ -137,7 +156,8 @@
 <ul>
   <li>
     <strong>YouTube and Google (external parties)</strong> — the app calls the YouTube
-    Data API to fetch the public channel and video information described above, and plays
+    Data API to find channels and to fetch the public channel and video information described
+    above, uses the speech service of the device for voice search, and plays
     videos through YouTube's official embedded player. The video playback itself is
     processed by YouTube's servers, as with any YouTube video. Your use of those services
     is governed by the
@@ -194,7 +214,8 @@
 <h2>Children's privacy</h2>
 <p>
   PickIT is designed for children, including children under 13, and operates in line with
-  COPPA. It does not collect personal information from children or anyone else. The
+  COPPA. We do not collect personal information from children or anyone else. How voice search
+  uses the speech service of the device is described above. The
   device codes used for PickIT Pro are used only to turn Pro on for a family's devices, never
   for advertising or tracking, and cannot be used to contact a child. The app's purpose is to let a parent
   restrict a child's viewing to chosen channels and set screen-time limits.
